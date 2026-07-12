@@ -1,0 +1,6 @@
+{
+  "name": "숲속 마을 게시판",
+  "description": "A fully-featured local Bulletin Board application with categories, posts, likes, commenting, and search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
